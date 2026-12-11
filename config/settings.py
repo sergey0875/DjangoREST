@@ -41,7 +41,9 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
-    "users", "materials", 'rest_framework', 'django_filters', 'rest_framework_simplejwt', 'drf_yasg',
+    "users", "materials", 'rest_framework',
+    'django_filters', 'rest_framework_simplejwt',
+    'drf_yasg', 'django_celery_beat',
 ]
 
 MIDDLEWARE = [
